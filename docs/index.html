@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Книжная полка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- шапка сайта -->
+    <header>
+        <div class="top">
+            <a class="logo" href="#home">Книжная полка</a>
+            <nav>
+                <a href="#catalog">Каталог</a>
+                <a href="#about">О библиотеке</a>
+            </nav>
+            <form action="https://openlibrary.org/search" method="get">
+                <input type="search" name="q" placeholder="Название книги"
+                       aria-label="Поиск книги в Open Library" required>
+                <button>Найти</button>
+            </form>
+        </div>
+    </header>
+
+    <main id="home">
+        <!-- приветствие и преимущества -->
+        <section class="welcome">
+            <p class="small">ЭЛЕКТРОННАЯ БИБЛИОТЕКА</p>
+            <h1>Найдите свою следующую книгу</h1>
+            <p>Выбирайте книги по интересам и открывайте новых авторов.</p>
+            <div class="features">
+                <div><h3>Читайте</h3><p>Книги разных жанров</p></div>
+                <div><h3>Выбирайте</h3><p>Подборки для чтения</p></div>
+                <div><h3>Узнавайте</h3><p>Новые имена и истории</p></div>
+            </div>
+        </section>
+
+        <!-- ссылки на разделы -->
+        <nav class="categories" aria-label="Разделы каталога">
+            <a href="#popular">Популярное</a>
+            <a href="#favorites">Любимые книги</a>
+            <a href="#classic">Классика</a>
+        </nav>
+
+        <!-- карточки книг -->
+        <div id="catalog">
+            <h2>Каталог книг</h2>
+            
+            <section class="shelf" id="popular">
+                <h3>Популярное</h3>
+                <div class="books">
+                    
+                    <article class="card">
+                        <div class="cover wine">
+                            <span>М. Булгаков</span>
+                            <strong>Мастер и Маргарита</strong>
+                            <span>КНИЖНАЯ ПОЛКА</span>
+                        </div>
+                        <a class="button"
+                           href="https://openlibrary.org/search?q=%D0%9C%D0%B0%D1%81%D1%82%D0%B5%D1%80%20%D0%B8%20%D0%9C%D0%B0%D1%80%D0%B3%D0%B0%D1%80%D0%B8%D1%82%D0%B0">
+                            Подробнее
+                        </a>
+                    </article>
+                    
+                    <article class="card">
+                        <div class="cover rose">
+                            <span>Дж. Остин</span>
+                            <strong>Гордость и предубеждение</strong>
+                            <span>КНИЖНАЯ ПОЛКА</span>
+                        </div>
+                        <a class="button"
+                           href="https://openlibrary.org/search?q=%D0%93%D0%BE%D1%80%D0%B4%D0%BE%D1%81%D1%82%D1%8C%20%D0%B8%20%D0%BF%D1%80%D0%B5%D0%B4%D1%83%D0%B1%D0%B5%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5">
+                            Подробнее
+                        </a>
+                    </article>
+                    
+                    <article class="card">
+                        <div class="cover navy">
+                            <span>Дж. Оруэлл</span>
+                            <strong>1984</strong>
+                            <span>КНИЖНАЯ ПОЛКА</span>
+                        </div>
+                        <a class="button"
+                           href="https://openlibrary.org/search?q=1984">
+                            Подробнее
+                        </a>
+                    </article>
+                    
+                    <article class="card">
+                        <div class="cover gold">
+                            <span>А. де Сент-Экзюпери</span>
+                            <strong>Маленький принц</strong>
+                            <span>КНИЖНАЯ ПОЛКА</span>
+                        </div>
+                        <a class="button"
+                           href="https://openlibrary.org/search?q=%D0%9C%D0%B0%D0%BB%D0%B5%D0%BD%D1%8C%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%B8%D0%BD%D1%86">
+                            Подробнее
+                        </a>
+                    </article>
+                    
+                </div>
+            </section>
+            
+            <section class="shelf" id="favorites">
+                <h3>Любимые книги</h3>
+                <div class="books">
+                    
+                    <article class="card">
+                        <div class="cover green">
+                            <span>Ш. Бронте</span>
+                            <strong>Джейн Эйр</strong>
+                            <span>КНИЖНАЯ ПОЛКА</span>
+                        </div>
+                        <a class="button"
+                           href="https://openlibrary.org/search?q=%D0%94%D0%B6%D0%B5%D0%B9%D0%BD%20%D0%AD%D0%B9%D1%80">
+                            Подробнее
+                        </a>
+                    </article>
+                    
+                    <article class="card">
+                        <div class="cover sand">
+                            <span>М. Твен</span>
+                            <strong>Приключения Тома Сойера</strong>
+                            <span>КНИЖНАЯ ПОЛКА</span>
+                        </div>
+                        <a class="button"
+                           href="https://openlibrary.org/search?q=%D0%9F%D1%80%D0%B8%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%A2%D0%BE%D0%BC%D0%B0%20%D0%A1%D0%BE%D0%B9%D0%B5%D1%80%D0%B0">
+                            Подробнее
+                        </a>
+                    </article>
+                    
+                    <article class="card">
+                        <div class="cover navy">
+                            <span>А. Дюма</span>
+                            <strong>Три мушкетёра</strong>
+                            <span>КНИЖНАЯ ПОЛКА</span>
+                        </div>
+                        <a class="button"
+                           href="https://openlibrary.org/search?q=%D0%A2%D1%80%D0%B8%20%D0%BC%D1%83%D1%88%D0%BA%D0%B5%D1%82%D1%91%D1%80%D0%B0">
+                            Подробнее
+                        </a>
+                    </article>
+                    
+                    <article class="card">
+                        <div class="cover rose">
+                            <span>Л. Кэрролл</span>
+                            <strong>Алиса в Стране чудес</strong>
+                            <span>КНИЖНАЯ ПОЛКА</span>
+                        </div>
+                        <a class="button"
+                           href="https://openlibrary.org/search?q=%D0%90%D0%BB%D0%B8%D1%81%D0%B0%20%D0%B2%20%D0%A1%D1%82%D1%80%D0%B0%D0%BD%D0%B5%20%D1%87%D1%83%D0%B4%D0%B5%D1%81">
+                            Подробнее
+                        </a>
+                    </article>
+                    
+                </div>
+            </section>
+            
+            <section class="shelf" id="classic">
+                <h3>Классика</h3>
+                <div class="books">
+                    
+                    <article class="card">
+                        <div class="cover navy">
+                            <span>Г. Мелвилл</span>
+                            <strong>Моби Дик</strong>
+                            <span>КНИЖНАЯ ПОЛКА</span>
+                        </div>
+                        <a class="button"
+                           href="https://openlibrary.org/search?q=%D0%9C%D0%BE%D0%B1%D0%B8%20%D0%94%D0%B8%D0%BA">
+                            Подробнее
+                        </a>
+                    </article>
+                    
+                    <article class="card">
+                        <div class="cover green">
+                            <span>Дж. Лондон</span>
+                            <strong>Морской волк</strong>
+                            <span>КНИЖНАЯ ПОЛКА</span>
+                        </div>
+                        <a class="button"
+                           href="https://openlibrary.org/search?q=%D0%9C%D0%BE%D1%80%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B2%D0%BE%D0%BB%D0%BA">
+                            Подробнее
+                        </a>
+                    </article>
+                    
+                    <article class="card">
+                        <div class="cover wine">
+                            <span>А. Чехов</span>
+                            <strong>Вишнёвый сад</strong>
+                            <span>КНИЖНАЯ ПОЛКА</span>
+                        </div>
+                        <a class="button"
+                           href="https://openlibrary.org/search?q=%D0%92%D0%B8%D1%88%D0%BD%D1%91%D0%B2%D1%8B%D0%B9%20%D1%81%D0%B0%D0%B4">
+                            Подробнее
+                        </a>
+                    </article>
+                    
+                    <article class="card">
+                        <div class="cover gold">
+                            <span>И. Тургенев</span>
+                            <strong>Отцы и дети</strong>
+                            <span>КНИЖНАЯ ПОЛКА</span>
+                        </div>
+                        <a class="button"
+                           href="https://openlibrary.org/search?q=%D0%9E%D1%82%D1%86%D1%8B%20%D0%B8%20%D0%B4%D0%B5%D1%82%D0%B8">
+                            Подробнее
+                        </a>
+                    </article>
+                    
+                </div>
+            </section>
+            
+        </div>
+
+        <!-- информация о библиотеке -->
+        <section class="about" id="about">
+            <div>
+                <h2>О библиотеке</h2>
+                <p>Книжная полка — учебный каталог, созданный по примеру
+                   электронной библиотеки Open Library.</p>
+                <p>На странице можно выбрать подборку и перейти к поиску книги.</p>
+                <a href="https://openlibrary.org/">Открыть оригинал →</a>
+            </div>
+            <div class="numbers">
+                <p><strong>12</strong> книг</p>
+                <p><strong>3</strong> подборки</p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <span>Книжная полка · учебный проект</span>
+        <a href="#home">В начало ↑</a>
+    </footer>
+</body>
+</html>

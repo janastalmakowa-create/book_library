@@ -1,0 +1,92 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Книжная полка</title>
+    <link rel="stylesheet" href="{% static 'main/style.css' %}">
+</head>
+<body>
+    <!-- шапка сайта -->
+    <header>
+        <div class="top">
+            <a class="logo" href="#home">Книжная полка</a>
+            <nav>
+                <a href="#catalog">Каталог</a>
+                <a href="#about">О библиотеке</a>
+            </nav>
+            <form action="https://openlibrary.org/search" method="get">
+                <input type="search" name="q" placeholder="Название книги"
+                       aria-label="Поиск книги в Open Library" required>
+                <button>Найти</button>
+            </form>
+        </div>
+    </header>
+
+    <main id="home">
+        <!-- приветствие и преимущества -->
+        <section class="welcome">
+            <p class="small">ЭЛЕКТРОННАЯ БИБЛИОТЕКА</p>
+            <h1>Найдите свою следующую книгу</h1>
+            <p>Выбирайте книги по интересам и открывайте новых авторов.</p>
+            <div class="features">
+                <div><h3>Читайте</h3><p>Книги разных жанров</p></div>
+                <div><h3>Выбирайте</h3><p>Подборки для чтения</p></div>
+                <div><h3>Узнавайте</h3><p>Новые имена и истории</p></div>
+            </div>
+        </section>
+
+        <!-- ссылки на разделы -->
+        <nav class="categories" aria-label="Разделы каталога">
+            <a href="#popular">Популярное</a>
+            <a href="#favorites">Любимые книги</a>
+            <a href="#classic">Классика</a>
+        </nav>
+
+        <!-- карточки книг -->
+        <div id="catalog">
+            <h2>Каталог книг</h2>
+            {% for title, section_id, books in sections %}
+            <section class="shelf" id="{{ section_id }}">
+                <h3>{{ title }}</h3>
+                <div class="books">
+                    {% for name, author, color in books %}
+                    <article class="card">
+                        <div class="cover {{ color }}">
+                            <span>{{ author }}</span>
+                            <strong>{{ name }}</strong>
+                            <span>КНИЖНАЯ ПОЛКА</span>
+                        </div>
+                        <a class="button"
+                           href="https://openlibrary.org/search?q={{ name|urlencode }}">
+                            Подробнее
+                        </a>
+                    </article>
+                    {% endfor %}
+                </div>
+            </section>
+            {% endfor %}
+        </div>
+
+        <!-- информация о библиотеке -->
+        <section class="about" id="about">
+            <div>
+                <h2>О библиотеке</h2>
+                <p>Книжная полка — учебный каталог, созданный по примеру
+                   электронной библиотеки Open Library.</p>
+                <p>На странице можно выбрать подборку и перейти к поиску книги.</p>
+                <a href="https://openlibrary.org/">Открыть оригинал →</a>
+            </div>
+            <div class="numbers">
+                <p><strong>12</strong> книг</p>
+                <p><strong>3</strong> подборки</p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <span>Книжная полка · учебный проект</span>
+        <a href="#home">В начало ↑</a>
+    </footer>
+</body>
+</html>

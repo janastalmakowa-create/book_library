@@ -1,0 +1,119 @@
+/* общие стили */
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    background: #e6ebe7;
+    color: #233832;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+a { color: #236657; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* верхнее меню */
+header { background: #244b40; color: white; }
+.top, footer {
+    max-width: 1000px;
+    margin: auto;
+    padding: 18px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.top a { color: white; }
+.logo { font: bold 24px Georgia, serif; }
+nav { display: flex; gap: 18px; flex-wrap: wrap; }
+form { display: flex; gap: 6px; }
+input, button {
+    padding: 9px;
+    border: 1px solid #c8d6ce;
+    border-radius: 6px;
+    font: inherit;
+}
+button { background: #e8cc8d; cursor: pointer; }
+
+/* основная часть */
+main {
+    max-width: 952px;
+    margin: 24px auto;
+    padding: 28px;
+    background: #fff;
+    border-radius: 12px;
+}
+h1, h2, h3, p { margin: 0 0 12px; }
+h1 { font-family: Georgia, serif; font-size: 32px; }
+.small { font-size: 12px; letter-spacing: 2px; color: #557269; }
+.welcome { padding: 24px; background: #edf4ef; border-radius: 8px; }
+.features, .books {
+    display: grid;
+    gap: 16px;
+}
+.features { grid-template-columns: repeat(3, 1fr); margin-top: 20px; }
+.features div { padding: 14px; background: white; border-radius: 6px; }
+.features p { margin: 0; font-size: 14px; }
+
+.categories { margin: 24px 0; }
+.categories a { background: #e6eee9; padding: 8px 14px; border-radius: 6px; }
+.shelf {
+    padding: 18px; margin-bottom: 18px;
+    background: #f5f5ee; border-radius: 8px;
+}
+.books { grid-template-columns: repeat(4, 1fr); }
+.card { min-width: 0; }
+.cover {
+    min-height: 208px;
+    padding: 15px 12px;
+    border: 4px double #f4e3ba;
+    border-left-width: 9px;
+    border-radius: 2px 6px 6px 2px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: space-between;
+    font-family: Georgia, serif;
+}
+.cover span { font-size: 12px; }
+.cover strong { font-size: 21px; line-height: 1.25; }
+.wine { background: #773c4c; }
+.rose { background: #945c52; }
+.navy { background: #314f68; }
+.gold { background: #846320; }
+.green { background: #386555; }
+.sand { background: #78604e; }
+.button {
+    display: block;
+    margin-top: 8px;
+    padding: 6px;
+    text-align: center;
+    background: white;
+    border: 1px solid #c9d7cc;
+    border-radius: 5px;
+}
+.button:hover { background: #e1ebe4; }
+
+/* о проекте и подвал */
+.about {
+    display: flex;
+    gap: 24px;
+    padding: 20px;
+    background: #edf4ef;
+    border-radius: 8px;
+}
+.about div:first-child { flex: 1; }
+.numbers { min-width: 140px; }
+.numbers strong { font-size: 25px; }
+footer { font-size: 14px; }
+
+/* вид на небольшом экране */
+@media (max-width: 650px) {
+    main { padding: 14px; margin: 12px; }
+    .features { grid-template-columns: 1fr; }
+    .books { grid-template-columns: repeat(2, 1fr); }
+    .about { flex-direction: column; }
+    form { width: 100%; }
+    input { min-width: 0; flex: 1; }
+}
